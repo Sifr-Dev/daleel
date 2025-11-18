@@ -1,4 +1,5 @@
 # daleel prototype entry point (the search comparison).
+# prototype entry point for daleel
 import argparse
 import sys
 
