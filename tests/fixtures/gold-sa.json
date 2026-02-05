@@ -1,0 +1,111 @@
+{
+  "search_metadata": {
+    "status": "Success",
+    "created_at": "2025-01-06T20:00:00Z"
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "سعر الذهب اليوم",
+    "gl": "sa",
+    "hl": "ar",
+    "device": "desktop"
+  },
+  "search_information": {
+    "total_results": 12400000,
+    "time_taken_displayed": 0.42,
+    "query_displayed": "سعر الذهب اليوم"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "title": "متجر الذهب السعودي",
+      "link": "https://www.goldstore-sa.example/ar",
+      "displayed_link": "goldstore-sa.example",
+      "snippet": "توصيل لجميع مدن المملكة."
+    },
+    {
+      "position": 2,
+      "title": "استثمر في الذهب",
+      "link": "https://www.saudiinvest.example/gold",
+      "displayed_link": "saudiinvest.example",
+      "snippet": "حسابات ذهب استثمارية."
+    }
+  ],
+  "local_results": [
+    {
+      "position": 1,
+      "title": "سوق الذهب - الرياض",
+      "type": "سوق",
+      "rating": 4.5,
+      "address": "حي البطحاء، الرياض"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "كم سعر جرام الذهب عيار 21 اليوم؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D9%83%D9%85%20%D8%B3%D8%B9%D8%B1%20%D8%AC%D8%B1%D8%A7%D9%85%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%B9%D9%8A%D8%A7%D8%B1%2021%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D8%9F"
+    },
+    {
+      "question": "وش أفضل وقت لشراء الذهب في السعودية؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D9%88%D8%B4%20%D8%A3%D9%81%D8%B6%D9%84%20%D9%88%D9%82%D8%AA%20%D9%84%D8%B4%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F"
+    },
+    {
+      "question": "هل يوجد ضريبة على شراء الذهب؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D9%87%D9%84%20%D9%8A%D9%88%D8%AC%D8%AF%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D8%9F"
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "سعر الذهب بالريال السعودي",
+      "link": "https://www.google.com/search?q=%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%A8%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A"
+    },
+    {
+      "query": "محلات الذهب في الرياض",
+      "link": "https://www.google.com/search?q=%D9%85%D8%AD%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6"
+    },
+    {
+      "query": "سعر الذهب عيار 22",
+      "link": "https://www.google.com/search?q=%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%B9%D9%8A%D8%A7%D8%B1%2022"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "سعر الذهب اليوم مباشر",
+      "link": "https://www.goldpricetoday.com/ar/gold-prices",
+      "displayed_link": "www.goldpricetoday.com",
+      "snippet": "أسعار الذهب اليوم محدثة لحظة بلحظة بالعملات العربية."
+    },
+    {
+      "position": 2,
+      "title": "أسعار الذهب في السعودية - أرقام",
+      "link": "https://www.argaam.com/ar/article/articledetail/id/1812345",
+      "displayed_link": "www.argaam.com",
+      "snippet": "تحليل يومي لأسعار الذهب في السوق السعودي."
+    },
+    {
+      "position": 3,
+      "title": "Gold Price Today - Investing.com",
+      "link": "https://sa.investing.com/currencies/xau-usd",
+      "displayed_link": "sa.investing.com",
+      "snippet": "تابع سعر الأوقية والجرام مباشرة مع الرسوم البيانية."
+    },
+    {
+      "position": 4,
+      "title": "سعر الذهب اليوم في السعودية بالريال",
+      "link": "https://www.mubasher.info/markets/TDWL/gold",
+      "displayed_link": "www.mubasher.info",
+      "snippet": "سعر الجرام بالريال السعودي لجميع العيارات."
+    },
+    {
+      "position": 5,
+      "title": "أسعار الذهب عيار 21 وعيار 24",
+      "link": "https://www.almasryalyoum.com/news/details/3210987",
+      "displayed_link": "www.almasryalyoum.com",
+      "snippet": "تغطية يومية لأسعار الذهب في الأسواق العربية."
+    }
+  ]
+}
