@@ -1,35 +1,54 @@
 # Daleel (دليل)
 
-Daleel (دليل, "guide") compares how Google answers the same Arabic query in
-Egypt, Saudi Arabia, the UAE and Morocco, side by side.
+Daleel (دليل, "guide") is a **complete SerpApi application**: it compares how
+Google answers the same Arabic query in Egypt, Saudi Arabia, the UAE and
+Morocco, side by side, and tracks a domain's rank in each market over time.
 
-I built it on SerpApi's Google Search API.
+It is not a tutorial demo. The repository contains the production dashboard,
+the rank tracker, the bilingual UI, a local SQLite cache, fixture-backed tests,
+a manual live-check script, the `serpkit` contract suite, and a Remotion
+tutorial that walks through the workflow.
 
-## What it does
-- Compares one Arabic query across four markets: organic ranks, ads, local
-  pack, People Also Ask and related searches.
-- Aligns shared results in one view and marks results unique to each market.
-- Tracks a domain's position per country over time, with history charts.
-- Arabic first, fully RTL, with an English toggle and an Arabic numerals option.
-- Every compare gets a stable URL you can share.
+## What is included
 
-## Why I built it
-Arabic search results differ by market in ways you only see when you look at
-them together. A query about gold prices surfaces completely different
-publishers, ads and local packs in Cairo than in Riyadh or Casablanca, and
-People Also Ask exposes dialect and intent differences per country. I wanted
-a real tool for that, built on SerpApi's localization parameters.
+- **Four-market comparison dashboard** — one Arabic query, four Google
+  markets, with organic ranks, ads, local pack, People Also Ask and related
+  searches aligned in a single view. Shared results and results unique to a
+  market are marked.
+- **Rank tracker** — a domain's position per country, checked on demand, with
+  history charts.
+- **Bilingual UI** — Arabic first and fully RTL, with an English toggle and an
+  Arabic (Eastern) numerals option.
+- **Local SQLite cache** — every (query, market) response is cached for 24
+  hours, and rank history lives in the same local database.
+- **Fixture-backed tests** — `npm test` runs Vitest against saved SerpApi
+  responses; no network and no API key are used.
+- **Live-check script** — `npm run live-check` makes real SerpApi calls for one
+  query and writes a dated validation note.
+- **serpkit contract suite** — `serpkit/` is a language-neutral SerpApi-style
+  contract: a fixture server, a 19-case JSON spec, five independent runners
+  (Go, Rust, TypeScript, Ruby, C#), and a mutation gate that requires each
+  deliberately broken client to fail.
+- **Remotion tutorial** — `tutorial/remotion/` is a small React video project
+  that explains install, key setup, compare, results, rank tracking,
+  Arabic/English and numerals, fixture tests, and deploy.
 
 ## Run it
-Needs a SerpApi key (the free plan works).
+
+Needs Node 20+ and a SerpApi key (the free plan works).
 
 ```
-cp .env.example .env   # add your key
+cp .env.example .env   # add SERPAPI_KEY
 npm install
 npm run dev
 ```
 
+Then open the local URL printed by Next.js. `npm run seed:demo` fills the
+local database with saved fixtures if you want to browse the UI before adding
+a key.
+
 ## How it uses SerpApi
+
 One compare runs four searches, one per market:
 
 | Market | google_domain | gl | hl |
@@ -53,8 +72,40 @@ rank tracker, `ads` and `local_results` power the market insights,
 `related_questions` and `related_searches` expose dialect and intent
 differences per country.
 
+## Testing and validation
+
+```
+npm test              # Vitest against saved fixtures, no network
+npm run typecheck     # tsc --noEmit
+npm run build         # production build
+npm run live-check    # real SerpApi calls; requires SERPAPI_KEY
+```
+
+The `serpkit/` suite has its own instructions in
+[`serpkit/README.md`](serpkit/README.md). In short, `verify/run_all.sh` builds
+the fixture server and every runner, runs all runners against the 19-case
+contract, then runs the mutation and claims gates. It uses only
+`127.0.0.1` and needs no SerpApi key.
+
+The Remotion tutorial is documented in
+[`tutorial/remotion/README.md`](tutorial/remotion/README.md).
+
+## Repository layout
+
+| Path | What it is |
+|---|---|
+| `app/`, `lib/`, `scripts/`, `tests/` | the Daleel Next.js application, tests and live-check script |
+| `serpkit/` | the SerpApi-style contract suite and five runners |
+| `tutorial/remotion/` | the Remotion tutorial video project |
+| `docs/` | demo script and Arabic write-up |
+
 ## Limits
+
 Four markets in v1, Google Search only, rank checks run on demand, free-plan
-budget. Maps and News are the v2 direction.
+budget. Maps and News are the v2 direction. Live SerpApi calls require
+`SERPAPI_KEY` and were not run while preparing this repository; all verified
+behaviour comes from saved fixtures. Deployment has not been done yet: the
+domain and deploy target are undecided, and SQLite on a serverless host will
+need a different store.
 
 Arabic: [README.ar.md](README.ar.md).
