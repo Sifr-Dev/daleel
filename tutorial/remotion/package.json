@@ -1,0 +1,25 @@
+{
+  "name": "daleel-remotion-tutorial",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Remotion tutorial for Daleel, a complete SerpApi application",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts DaleelTutorial out/daleel-tutorial.mp4",
+    "still": "remotion still src/index.ts DaleelTutorial out/daleel-tutorial.png --frame=90",
+    "typecheck": "tsc --noEmit",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.464",
+    "react": "^19.3.0-canary-a757cb76-20251002",
+    "react-dom": "^19.3.0-canary-a757cb76-20251002",
+    "remotion": "^4.0.464"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "5.9.3"
+  }
+}
