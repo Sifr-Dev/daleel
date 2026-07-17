@@ -1,0 +1,9 @@
+# Vercel installs dependencies itself; upload source only.
+node_modules
+**/node_modules
+.next
+out
+**/out
+core.*
+*.tsbuildinfo
+.git
