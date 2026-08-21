@@ -49,7 +49,7 @@ export function AddKeywordForm({ locale }: { locale: Locale }) {
   );
 }
 
-export function KeywordActions({ id, locale }: { id: number; locale: Locale }) {
+export function KeywordActions({ id, locale }: { id: string; locale: Locale }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const router = useRouter();

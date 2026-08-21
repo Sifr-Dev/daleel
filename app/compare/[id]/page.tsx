@@ -1,5 +1,4 @@
 import { notFound } from "next/navigation";
-import { getDb } from "@/lib/db";
 import { loadCompare } from "@/lib/service";
 import { alignResults } from "@/lib/compare";
 import { computeInsights } from "@/lib/insights";
@@ -17,11 +16,8 @@ const MARKET_COLORS: Record<string, string> = {
 
 export default async function ComparePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const runId = Number(id);
-  if (!Number.isInteger(runId) || runId <= 0) notFound();
 
-  const db = getDb();
-  const stored = loadCompare(db, runId);
+  const stored = await loadCompare(id);
   if (!stored) notFound();
 
   const { locale, arabicDigits } = await getPrefs();

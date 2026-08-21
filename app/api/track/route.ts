@@ -1,18 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getDb } from "@/lib/db";
 import { normalizeDomain } from "@/lib/rank";
+import { addKeyword, deleteKeyword, listChecks, listKeywords } from "@/lib/store";
 
 export async function GET() {
-  const db = getDb();
-  const keywords = db
-    .prepare("SELECT id, keyword, domain, created_at FROM tracked_keywords ORDER BY id DESC")
-    .all();
-  const checks = db
-    .prepare(
-      `SELECT keyword_id, market, position, checked_at FROM rank_checks
-       ORDER BY checked_at ASC, id ASC`
-    )
-    .all();
+  const [keywords, checks] = await Promise.all([listKeywords(), listChecks()]);
   return NextResponse.json({ keywords, checks });
 }
 
@@ -28,20 +19,14 @@ export async function POST(req: NextRequest) {
   if (!keyword || !domain) {
     return NextResponse.json({ error: "missing_fields" }, { status: 400 });
   }
-  const db = getDb();
-  const id = db
-    .prepare("INSERT INTO tracked_keywords (keyword, domain, created_at) VALUES (?, ?, ?)")
-    .run(keyword, domain, new Date().toISOString()).lastInsertRowid as number;
+  const id = await addKeyword(keyword, domain);
   return NextResponse.json({ id });
 }
 
 export async function DELETE(req: NextRequest) {
-  const id = Number(req.nextUrl.searchParams.get("id"));
-  if (!Number.isInteger(id) || id <= 0) {
+  const id = req.nextUrl.searchParams.get("id") ?? "";
+  if (!(await deleteKeyword(id))) {
     return NextResponse.json({ error: "invalid_id" }, { status: 400 });
   }
-  const db = getDb();
-  db.prepare("DELETE FROM rank_checks WHERE keyword_id = ?").run(id);
-  db.prepare("DELETE FROM tracked_keywords WHERE id = ?").run(id);
   return NextResponse.json({ ok: true });
 }
