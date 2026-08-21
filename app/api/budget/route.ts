@@ -1,5 +1,4 @@
 import { NextResponse } from "next/server";
-import { getDb } from "@/lib/db";
 import { liveFetchesThisMonth } from "@/lib/cache";
 import { getAccountInfo } from "@/lib/serpapi";
 
@@ -18,8 +17,7 @@ export async function GET() {
       });
     }
   }
-  const db = getDb();
-  const used = liveFetchesThisMonth(db);
+  const used = await liveFetchesThisMonth();
   return NextResponse.json({
     source: "local",
     left: Math.max(0, FREE_PLAN_MONTHLY - used),

@@ -25,7 +25,7 @@ export default function CompareForm({ locale }: { locale: Locale }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ query: trimmed }),
       });
-      const data = (await res.json()) as { id?: number; error?: string };
+      const data = (await res.json()) as { id?: string; error?: string };
       if (res.status === 503 && data.error === "missing_key") {
         setError(t(locale, "errorNoKey"));
       } else if (!res.ok || !data.id) {
