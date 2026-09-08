@@ -6,20 +6,23 @@
   "scripts": {
     "dev": "remotion studio src/index.ts",
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts DaleelTutorial out/daleel-tutorial.mp4",
-    "still": "remotion still src/index.ts DaleelTutorial out/daleel-tutorial.png --frame=90",
+    "render": "remotion render src/index.ts DaleelTutorial out/daleel-tutorial-en.mp4",
+    "render:ar": "remotion render src/index.ts DaleelTutorialAr out/daleel-tutorial-ar.mp4",
+    "render:both": "npm run render && npm run render:ar",
+    "still": "remotion still src/index.ts DaleelTutorial out/daleel-tutorial-en.png --frame=90",
+    "still:ar": "remotion still src/index.ts DaleelTutorialAr out/daleel-tutorial-ar.png --frame=90",
     "typecheck": "tsc --noEmit",
     "upgrade": "remotion upgrade"
   },
   "dependencies": {
-    "@remotion/cli": "^4.0.464",
+    "@remotion/cli": "^4.0.535",
     "react": "^19.3.0-canary-a757cb76-20251002",
     "react-dom": "^19.3.0-canary-a757cb76-20251002",
-    "remotion": "^4.0.464"
+    "remotion": "^4.0.535"
   },
   "devDependencies": {
-    "@types/react": "^19.2.15",
-    "@types/react-dom": "^19.2.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
     "typescript": "5.9.3"
   }
 }

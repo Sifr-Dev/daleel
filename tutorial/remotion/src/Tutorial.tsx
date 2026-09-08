@@ -11,9 +11,9 @@ import { Tests } from "./scenes/Tests";
 import { Deploy } from "./scenes/Deploy";
 import { Outro } from "./scenes/Outro";
 
-const INTRO = 150;
-const STEP = 150;
-const DETAILED = 165;
+export const INTRO = 150;
+export const STEP = 150;
+export const DETAILED = 165;
 
 export const TUTORIAL_DURATION =
   INTRO + STEP * 3 + DETAILED * 5 + STEP;

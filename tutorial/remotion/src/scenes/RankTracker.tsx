@@ -31,7 +31,7 @@ export const RankTracker: React.FC = () => {
         </Reveal>
         <Reveal delay={24}>
           <Bullet accent={colors.amber}>
-            History stays in the local SQLite database and renders a chart per country.
+            History is stored in MongoDB and renders a chart per country.
           </Bullet>
         </Reveal>
         <Reveal delay={34}>
