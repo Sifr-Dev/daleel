@@ -4,9 +4,11 @@
 
 **العربية أولا:** دليل فيديو يشرح تطبيق SerpApi كامل، خطوة بخطوة.
 
-<video controls width="960" poster="media/daleel-tutorial-ar.png" src="media/daleel-tutorial-ar.mp4"></video>
+[![Arabic tutorial video](media/daleel-tutorial-ar.gif)](media/daleel-tutorial-ar.mp4)
 
-<video controls width="960" poster="media/daleel-tutorial-en.png" src="media/daleel-tutorial-en.mp4"></video>
+[![English tutorial video](media/daleel-tutorial-en.gif)](media/daleel-tutorial-en.mp4)
+
+Full videos: [Arabic MP4](media/daleel-tutorial-ar.mp4) · [English MP4](media/daleel-tutorial-en.mp4)
 
 Daleel (دليل, "guide") is a **complete SerpApi application**: it compares how
 Google answers the same Arabic query in Egypt, Saudi Arabia, the UAE and
@@ -42,7 +44,7 @@ a manual live-check script and the `serpkit` contract suite.
 
 Needs Node 20+ and a SerpApi key (the free plan works).
 
-```
+```bash
 cp .env.example .env   # add SERPAPI_KEY
 npm install
 npm run dev
@@ -79,7 +81,7 @@ differences per country.
 
 ## Testing and validation
 
-```
+```bash
 npm test              # Vitest against saved fixtures, no network
 npm run typecheck     # tsc --noEmit
 npm run build         # production build

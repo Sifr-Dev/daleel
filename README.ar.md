@@ -6,17 +6,19 @@
 
 [English](README.md) | **العربية**
 
-<video controls width="960" poster="media/daleel-tutorial-ar.png" src="media/daleel-tutorial-ar.mp4"></video>
+[![درس دليل بالعربية](media/daleel-tutorial-ar.gif)](media/daleel-tutorial-ar.mp4)
 
-<video controls width="960" poster="media/daleel-tutorial-en.png" src="media/daleel-tutorial-en.mp4"></video>
+[![درس دليل بالإنجليزية](media/daleel-tutorial-en.gif)](media/daleel-tutorial-en.mp4)
+
+الفيديو كاملا: [العربية (MP4)](media/daleel-tutorial-ar.mp4) · [الإنجليزية (MP4)](media/daleel-tutorial-en.mp4)
 
 دليل تطبيق SerpApi كامل: يقارن كيف يجيب جوجل عن نفس الاستعلام العربي في مصر
 والسعودية والإمارات والمغرب، جنبا إلى جنب، ويتتبع ترتيب دومين في كل سوق عبر
 الزمن.
 
-هذا ليس عرضا تعليميا. المستودع يحتوي لوحة المقارنة الإنتاجية، ومتتبع الترتيب،
+هذا ليس عرضا تعليميا. المستودع يحتوي على لوحة المقارنة الإنتاجية، ومتتبع الترتيب،
 وواجهة ثنائية اللغة، ومخزن MongoDB، واختبارات مبنية على ردود محفوظة،
-وسكربت فحص حي، ومجموعة عقود `serpkit`.
+وبرنامج فحص حي، ومجموعة عقود `serpkit`.
 
 ## ما الذي يشمله
 
@@ -30,10 +32,10 @@
   للإنجليزية وخيار للأرقام العربية المشرقية.
 - **مخزن MongoDB** — كل نتيجة (استعلام، سوق) تخزن مؤقتا لمدة 24 ساعة، وسجل
   الترتيب يعيش في نفس قاعدة البيانات المشتركة. يحتاج التشغيل إلى `MONGODB_URI`،
-  وافتراض اسم قاعدة البيانات هو `daleel`.
+  والاسم الافتراضي لقاعدة البيانات هو `daleel`.
 - **اختبارات على ردود محفوظة** — `npm test` يشغل Vitest على ردود SerpApi
   محفوظة؛ بلا شبكة وبلا مفتاح API.
-- **سكربت فحص حي** — `npm run live-check` ينفذ اتصالات SerpApi حقيقية
+- **برنامج فحص حي** — `npm run live-check` ينفذ اتصالات SerpApi حقيقية
   لاستعلام واحد ويكتب ملاحظة تحقق مؤرخة.
 - **مجموعة عقود serpkit** — مجلد `serpkit/` عقد محايد اللغة على نمط SerpApi:
   خادم ردود محفوظة، ومواصفة JSON من 19 حالة، وخمسة مشغلات مستقلة (Go وRust
@@ -41,10 +43,11 @@
 
 ## التشغيل
 
-يحتاج Node 20+ ومفتاح SerpApi (الخطة المجانية تكفي).
+يحتاج إلى Node 20+ ومفتاح SerpApi (الخطة المجانية تكفي). أضف `SERPAPI_KEY`
+إلى ملف `.env`، ثم شغّل الأوامر التالية.
 
-```
-cp .env.example .env   # أضف SERPAPI_KEY
+```bash
+cp .env.example .env
 npm install
 npm run dev
 ```
@@ -77,26 +80,30 @@ SerpApi. الاختبارات تعمل على ردود محفوظة، وليس �
 
 ## الاختبار والتحقق
 
+```bash
+npm test
+npm run typecheck
+npm run build
+npm run live-check
 ```
-npm test              # Vitest على ردود محفوظة، بلا شبكة
-npm run typecheck     # tsc --noEmit
-npm run build         # بناء الإنتاج
-npm run live-check    # اتصالات SerpApi حقيقية؛ يتطلب SERPAPI_KEY
-```
+
+يعمل `npm test` على ردود محفوظة بلا شبكة، وينفذ `npm run typecheck` أمر
+`tsc --noEmit`، وينتج `npm run build` بناء الإنتاج. أما `npm run live-check`
+فينفذ اتصالات SerpApi حقيقية ويتطلب `SERPAPI_KEY`.
 
 لمجموعة `serpkit/` تعليماتها في [`serpkit/README.md`](serpkit/README.md).
 باختصار، `verify/run_all.sh` يبني خادم الردود وكل مشغل، ويشغل كل المشغلات على
 العقد ذي 19 حالة، ثم يشغل بوابتي التحوير والادعاءات. يستخدم `127.0.0.1` فقط
-ولا يحتاج مفتاح SerpApi.
+ولا يحتاج إلى مفتاح SerpApi.
 
 ## هيكل المستودع
 
 | المسار | ما هو |
 |---|---|
-| `app/` و`lib/` و`scripts/` و`tests/` | تطبيق Daleel على Next.js والاختبارات وسكربت الفحص الحي |
+| `app/` و`lib/` و`scripts/` و`tests/` | تطبيق Daleel على Next.js والاختبارات وبرنامج الفحص الحي |
 | `serpkit/` | مجموعة عقود على نمط SerpApi وخمسة مشغلات |
 | `media/` | فيديوهات الدرس الجاهزة بالعربية والإنجليزية |
-| `docs/` | سكربت العرض والكتابة العربية |
+| `docs/` | برنامج العرض والكتابة العربية |
 
 ## الحدود
 
