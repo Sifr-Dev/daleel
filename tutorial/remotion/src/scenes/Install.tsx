@@ -26,7 +26,7 @@ export const Install: React.FC = () => (
       </Reveal>
       <Reveal delay={32} from="left">
         <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-          <Bullet>Next.js 16 App Router, TypeScript, better-sqlite3 and zod.</Bullet>
+          <Bullet>Next.js 16 App Router, TypeScript, MongoDB and zod.</Bullet>
           <Bullet>Install runs offline-friendly from the committed lockfile.</Bullet>
           <Bullet accent={colors.amber}>
             No API key is needed just to explore the UI with the saved demo data.

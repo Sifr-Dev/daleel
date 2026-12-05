@@ -58,9 +58,10 @@ export const Scene: React.FC<{
   kickerAr?: string;
   title: string;
   titleAr?: string;
+  rtl?: boolean;
   accent?: string;
   children: React.ReactNode;
-}> = ({ step, total, kicker, kickerAr, title, titleAr, accent = colors.accent, children }) => {
+}> = ({ step, total, kicker, kickerAr, title, titleAr, rtl = false, accent = colors.accent, children }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const enter = spring({ frame, fps, config: { damping: 200 }, durationInFrames: 24 });
@@ -72,7 +73,9 @@ export const Scene: React.FC<{
         background:
           "radial-gradient(circle at 12% 8%, #13284d 0%, #070d1a 46%, #050912 100%)",
         color: colors.text,
-        fontFamily: fonts.latin,
+        fontFamily: rtl ? fonts.arabic : fonts.latin,
+        direction: rtl ? "rtl" : "ltr",
+        textAlign: rtl ? "right" : "left",
         padding: "58px 78px 46px",
       }}
     >
@@ -192,7 +195,11 @@ export const Scene: React.FC<{
           }}
         >
           <span>Daleel · دليل</span>
-          <span>Complete SerpApi application · not a tutorial demo</span>
+          <span>
+            {rtl
+              ? "تطبيق SerpApi كامل · ليس عرضا تعليميا"
+              : "Complete SerpApi application · not a tutorial demo"}
+          </span>
         </div>
       </div>
     </AbsoluteFill>

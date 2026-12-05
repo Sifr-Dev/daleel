@@ -31,8 +31,7 @@ export const SetKey: React.FC = () => (
             The free plan gives 250 searches a month. One compare uses four, cached for 24 hours.
           </Bullet>
           <Bullet accent={colors.green}>
-            Without a key, <code style={{ fontFamily: "monospace" }}>npm run seed:demo</code>{" "}
-            seeds the local SQLite database from saved fixtures.
+            Results are cached in MongoDB for 24 hours, so a repeat query costs nothing.
           </Bullet>
         </div>
       </Reveal>

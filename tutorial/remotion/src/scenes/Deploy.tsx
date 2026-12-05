@@ -4,11 +4,11 @@ import { CodeCard } from "../components/CodeCard";
 import { colors } from "../theme";
 
 const CHECKLIST = [
-  ["Host", "a Node server or container with a persistent disk"],
+  ["Host", "Vercel with a shared MongoDB store"],
   ["Build", "npm ci && npm run build"],
-  ["Start", "npm run start (or a process manager)"],
-  ["Env", "set SERPAPI_KEY in the host, never in git"],
-  ["Data", "mount data/ so SQLite survives restarts"],
+  ["Secrets", "SERPAPI_KEY and MONGODB_URI in Vercel"],
+  ["Data", "Atlas user with readWrite on the daleel database"],
+  ["Domain", "CNAME registered for the custom hostname"],
 ];
 
 export const Deploy: React.FC = () => (
@@ -16,10 +16,8 @@ export const Deploy: React.FC = () => (
     step={8}
     total={8}
     kicker="Step 08 · Deploy"
-    kickerAr="الخطوة الثامنة: النشر"
-    title="Ship it — not done yet"
-    titleAr="النشر لم يتم بعد"
-    accent={colors.amber}
+    title="Ship it"
+    accent={colors.green}
   >
     <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 18 }}>
       <Reveal delay={8}>
@@ -28,22 +26,21 @@ export const Deploy: React.FC = () => (
           lines={[
             { text: "npm ci", tone: "prompt" },
             { text: "npm run build", tone: "prompt" },
-            { text: "SERPAPI_KEY=... npm run start", tone: "prompt" },
-            { text: "# keep data/ on a persistent volume", tone: "comment" },
+            { text: "vercel --prod --yes --name daleel", tone: "prompt" },
+            { text: "# secrets live in Vercel, never in git", tone: "comment" },
           ]}
         />
       </Reveal>
-      <Reveal delay={34} from="left">
+      <Reveal delay={34}>
         <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+          <Bullet accent={colors.green}>
+            Deployed on Vercel. MongoDB keeps results across serverless invocations.
+          </Bullet>
           <Bullet accent={colors.amber}>
-            Deployment has not been done: the domain and target are still undecided.
+            A local SQLite file will not survive on a serverless host; use a shared database.
           </Bullet>
           <Bullet accent={colors.rose}>
-            On a serverless host the filesystem is ephemeral, so SQLite needs Turso,
-            Postgres, or a mounted volume instead.
-          </Bullet>
-          <Bullet accent={colors.green}>
-            Keep SERPAPI_KEY in the host&apos;s secret store and confirm the free-plan budget.
+            Keep the SerpApi key in Vercel secrets, never in the repository.
           </Bullet>
         </div>
       </Reveal>
@@ -58,7 +55,7 @@ export const Deploy: React.FC = () => (
           background: "rgba(16, 28, 52, 0.6)",
         }}
       >
-        <div style={{ fontSize: 17, letterSpacing: 3, color: colors.amber }}>
+        <div style={{ fontSize: 17, letterSpacing: 3, color: colors.green }}>
           PRE-DEPLOY CHECKLIST
         </div>
         <div style={{ marginTop: 20, display: "flex", flexDirection: "column", gap: 16 }}>
