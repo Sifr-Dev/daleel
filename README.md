@@ -5,7 +5,7 @@ Google answers the same Arabic query in Egypt, Saudi Arabia, the UAE and
 Morocco, side by side, and tracks a domain's rank in each market over time.
 
 It is not a tutorial demo. The repository contains the production dashboard,
-the rank tracker, the bilingual UI, a local SQLite cache, fixture-backed tests,
+the rank tracker, the bilingual UI, a MongoDB store, fixture-backed tests,
 a manual live-check script, the `serpkit` contract suite, and a Remotion
 tutorial that walks through the workflow.
 
@@ -19,8 +19,9 @@ tutorial that walks through the workflow.
   history charts.
 - **Bilingual UI** — Arabic first and fully RTL, with an English toggle and an
   Arabic (Eastern) numerals option.
-- **Local SQLite cache** — every (query, market) response is cached for 24
-  hours, and rank history lives in the same local database.
+- **MongoDB store** — every (query, market) response is cached for 24 hours,
+  and rank history lives in the same shared database. `MONGODB_URI` is the
+  only store configuration needed; `MONGODB_DB` defaults to `daleel`.
 - **Fixture-backed tests** — `npm test` runs Vitest against saved SerpApi
   responses; no network and no API key are used.
 - **Live-check script** — `npm run live-check` makes real SerpApi calls for one
@@ -102,10 +103,10 @@ The Remotion tutorial is documented in
 ## Limits
 
 Four markets in v1, Google Search only, rank checks run on demand, free-plan
-budget. Maps and News are the v2 direction. Live SerpApi calls require
-`SERPAPI_KEY` and were not run while preparing this repository; all verified
-behaviour comes from saved fixtures. Deployment has not been done yet: the
-domain and deploy target are undecided, and SQLite on a serverless host will
-need a different store.
+budget. Maps and News are the v2 direction. The fixture-backed tests need no
+network or credentials; live calls require `SERPAPI_KEY`. Deployment is on
+Vercel at `https://daleel.sifr.is-a.dev`, with MongoDB as the shared store so
+results survive across serverless invocations. See `.env.example` for the
+runtime configuration.
 
 Arabic: [README.ar.md](README.ar.md).

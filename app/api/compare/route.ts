@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getDb, normalizeQuery } from "@/lib/db";
+import { normalizeQuery } from "@/lib/db";
 import { runCompare, MissingKeyError } from "@/lib/service";
 
 export async function POST(req: NextRequest) {
@@ -14,8 +14,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "empty_query" }, { status: 400 });
   }
   try {
-    const db = getDb();
-    const { id } = await runCompare(db, query);
+    const { id } = await runCompare(query);
     return NextResponse.json({ id });
   } catch (e) {
     if (e instanceof MissingKeyError) {

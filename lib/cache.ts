@@ -1,4 +1,4 @@
-import type Database from "better-sqlite3";
+import { getDb } from "./mongo";
 import { serpResponseSchema, type SerpResponse } from "./serpapi";
 
 export const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
@@ -8,15 +8,16 @@ interface CacheRow {
   fetched_at: string;
 }
 
-export function getCached(
-  db: Database.Database,
+export async function getCached(
   queryNormalized: string,
   market: string,
   now: number = Date.now()
-): SerpResponse | null {
-  const row = db
-    .prepare("SELECT raw_json, fetched_at FROM cached_results WHERE query_normalized = ? AND market = ?")
-    .get(queryNormalized, market) as CacheRow | undefined;
+): Promise<SerpResponse | null> {
+  const db = await getDb();
+  const row = await db.collection<CacheRow>("cached_results").findOne(
+    { query_normalized: queryNormalized, market },
+    { projection: { raw_json: 1, fetched_at: 1 } }
+  );
   if (!row) return null;
   if (now - Date.parse(row.fetched_at) > CACHE_TTL_MS) return null;
   try {
@@ -26,26 +27,29 @@ export function getCached(
   }
 }
 
-export function setCached(
-  db: Database.Database,
+export async function setCached(
   queryNormalized: string,
   market: string,
   raw: unknown,
   live: boolean,
   fetchedAt: string = new Date().toISOString()
-): void {
-  db.prepare(
-    `INSERT INTO cached_results (query_normalized, market, fetched_at, raw_json, live)
-     VALUES (?, ?, ?, ?, ?)
-     ON CONFLICT (query_normalized, market)
-     DO UPDATE SET fetched_at = excluded.fetched_at, raw_json = excluded.raw_json, live = excluded.live`
-  ).run(queryNormalized, market, fetchedAt, JSON.stringify(raw), live ? 1 : 0);
+): Promise<void> {
+  const db = await getDb();
+  await db.collection("cached_results").updateOne(
+    { query_normalized: queryNormalized, market },
+    {
+      $set: {
+        fetched_at: fetchedAt,
+        raw_json: JSON.stringify(raw),
+        live,
+      },
+    },
+    { upsert: true }
+  );
 }
 
-export function liveFetchesThisMonth(db: Database.Database, now: Date = new Date()): number {
+export async function liveFetchesThisMonth(now: Date = new Date()): Promise<number> {
   const monthStart = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString();
-  const row = db
-    .prepare("SELECT COUNT(*) AS n FROM cached_results WHERE live = 1 AND fetched_at >= ?")
-    .get(monthStart) as { n: number };
-  return row.n;
+  const db = await getDb();
+  return db.collection("cached_results").countDocuments({ live: true, fetched_at: { $gte: monthStart } });
 }

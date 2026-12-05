@@ -1,5 +1,5 @@
-import { getDb } from "@/lib/db";
-import { MARKETS, type MarketCode } from "@/lib/markets";
+import { MARKETS } from "@/lib/markets";
+import { listChecks, listKeywords, type CheckRow, type KeywordRow } from "@/lib/store";
 import { getPrefs } from "@/lib/prefs";
 import { t, formatNumber, marketName } from "@/lib/i18n";
 import HistoryChart, { type HistoryPoint } from "../components/HistoryChart";
@@ -13,26 +13,8 @@ const MARKET_COLORS: Record<string, string> = {
   ma: "#1d4ed8",
 };
 
-interface KeywordRow {
-  id: number;
-  keyword: string;
-  domain: string;
-}
-interface CheckRow {
-  keyword_id: number;
-  market: MarketCode;
-  position: number | null;
-  checked_at: string;
-}
-
 export default async function TrackPage() {
-  const db = getDb();
-  const keywords = db
-    .prepare("SELECT id, keyword, domain FROM tracked_keywords ORDER BY id DESC")
-    .all() as KeywordRow[];
-  const checks = db
-    .prepare("SELECT keyword_id, market, position, checked_at FROM rank_checks ORDER BY checked_at ASC, id ASC")
-    .all() as CheckRow[];
+  const [keywords, checks] = await Promise.all([listKeywords(), listChecks()]);
 
   const { locale, arabicDigits } = await getPrefs();
   const fmt = (n: number) => formatNumber(n, arabicDigits);

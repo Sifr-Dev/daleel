@@ -13,7 +13,7 @@
     "live-check": "tsx scripts/live-check.ts"
   },
   "dependencies": {
-    "better-sqlite3": "^13.2.0",
+    "mongodb": "^6.20.0",
     "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -21,7 +21,6 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
-    "@types/better-sqlite3": "^9.6.0",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
