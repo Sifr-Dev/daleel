@@ -1,0 +1,83 @@
+{
+  "search_metadata": {
+    "status": "Success",
+    "created_at": "2026-12-03T20:00:00Z"
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "سعر الذهب اليوم",
+    "gl": "ma",
+    "hl": "ar",
+    "device": "desktop"
+  },
+  "search_information": {
+    "total_results": 12400000,
+    "time_taken_displayed": 0.42,
+    "query_displayed": "سعر الذهب اليوم"
+  },
+  "ads": [],
+  "local_results": [],
+  "related_questions": [
+    {
+      "question": "كم سعر جرام الذهب عيار 21 اليوم؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D9%83%D9%85%20%D8%B3%D8%B9%D8%B1%20%D8%AC%D8%B1%D8%A7%D9%85%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%B9%D9%8A%D8%A7%D8%B1%2021%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D8%9F"
+    },
+    {
+      "question": "شحال ثمن الذهب اليوم بالدرهم؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D8%B4%D8%AD%D8%A7%D9%84%20%D8%AB%D9%85%D9%86%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A8%D8%A7%D9%84%D8%AF%D8%B1%D9%87%D9%85%D8%9F"
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "ثمن الذهب بالدرهم",
+      "link": "https://www.google.com/search?q=%D8%AB%D9%85%D9%86%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%A8%D8%A7%D9%84%D8%AF%D8%B1%D9%87%D9%85"
+    },
+    {
+      "query": "محلات الصياغة الدار البيضاء",
+      "link": "https://www.google.com/search?q=%D9%85%D8%AD%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D9%84%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1"
+    },
+    {
+      "query": "سعر الذهب عيار 18",
+      "link": "https://www.google.com/search?q=%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%B9%D9%8A%D8%A7%D8%B1%2018"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "سعر الذهب اليوم مباشر",
+      "link": "https://www.goldpricetoday.com/ar/gold-prices",
+      "displayed_link": "www.goldpricetoday.com",
+      "snippet": "أسعار الذهب اليوم محدثة لحظة بلحظة بالعملات العربية."
+    },
+    {
+      "position": 2,
+      "title": "ثمن الذهب اليوم في المغرب",
+      "link": "https://www.hespress.com/economie/gold-1500.html",
+      "displayed_link": "www.hespress.com",
+      "snippet": "ثمن الغرام بالدرهم المغربي في محلات الصياغة."
+    },
+    {
+      "position": 3,
+      "title": "Gold Price Today - Investing.com",
+      "link": "https://sa.investing.com/currencies/xau-usd",
+      "displayed_link": "sa.investing.com",
+      "snippet": "تابع سعر الأوقية والجرام مباشرة مع الرسوم البيانية."
+    },
+    {
+      "position": 4,
+      "title": "أسعار الذهب في المغرب اليوم",
+      "link": "https://www.medias24.com/marches/or",
+      "displayed_link": "www.medias24.com",
+      "snippet": "تطور أسعار الذهب في السوق المغربي."
+    },
+    {
+      "position": 5,
+      "title": "أسعار الذهب عيار 21 وعيار 24",
+      "link": "https://www.almasryalyoum.com/news/details/3210987",
+      "displayed_link": "www.almasryalyoum.com",
+      "snippet": "تغطية يومية لأسعار الذهب في الأسواق العربية."
+    }
+  ]
+}

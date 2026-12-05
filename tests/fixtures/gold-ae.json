@@ -1,0 +1,91 @@
+{
+  "search_metadata": {
+    "status": "Success",
+    "created_at": "2026-12-03T20:00:00Z"
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "سعر الذهب اليوم",
+    "gl": "ae",
+    "hl": "ar",
+    "device": "desktop"
+  },
+  "search_information": {
+    "total_results": 12400000,
+    "time_taken_displayed": 0.42,
+    "query_displayed": "سعر الذهب اليوم"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "title": "Dubai Gold Souk Online",
+      "link": "https://www.dubaigoldsouk.example/en",
+      "displayed_link": "dubaigoldsouk.example",
+      "snippet": "Best gold rates in Dubai."
+    }
+  ],
+  "local_results": [],
+  "related_questions": [
+    {
+      "question": "كم سعر جرام الذهب عيار 21 اليوم؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D9%83%D9%85%20%D8%B3%D8%B9%D8%B1%20%D8%AC%D8%B1%D8%A7%D9%85%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%B9%D9%8A%D8%A7%D8%B1%2021%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D8%9F"
+    },
+    {
+      "question": "أين أشتري الذهب في دبي؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D8%A3%D9%8A%D9%86%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D9%81%D9%8A%20%D8%AF%D8%A8%D9%8A%D8%9F"
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "سعر الذهب في دبي بالدرهم",
+      "link": "https://www.google.com/search?q=%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D9%81%D9%8A%20%D8%AF%D8%A8%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AF%D8%B1%D9%87%D9%85"
+    },
+    {
+      "query": "سوق الذهب دبي",
+      "link": "https://www.google.com/search?q=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%AF%D8%A8%D9%8A"
+    },
+    {
+      "query": "سعر الذهب عيار 22",
+      "link": "https://www.google.com/search?q=%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%B9%D9%8A%D8%A7%D8%B1%2022"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "سعر الذهب اليوم مباشر",
+      "link": "https://www.goldpricetoday.com/ar/gold-prices",
+      "displayed_link": "www.goldpricetoday.com",
+      "snippet": "أسعار الذهب اليوم محدثة لحظة بلحظة بالعملات العربية."
+    },
+    {
+      "position": 2,
+      "title": "Gold rates in Dubai today",
+      "link": "https://www.khaleejtimes.com/gold-forex/gold-rates",
+      "displayed_link": "www.khaleejtimes.com",
+      "snippet": "سعر الذهب اليوم في أسواق دبي والإمارات بالدرهم."
+    },
+    {
+      "position": 3,
+      "title": "Gold Price Today - Investing.com",
+      "link": "https://sa.investing.com/currencies/xau-usd",
+      "displayed_link": "sa.investing.com",
+      "snippet": "تابع سعر الأوقية والجرام مباشرة مع الرسوم البيانية."
+    },
+    {
+      "position": 4,
+      "title": "سعر الذهب في الإمارات - الإمارات اليوم",
+      "link": "https://www.emaratalyoum.com/business/gold-prices",
+      "displayed_link": "www.emaratalyoum.com",
+      "snippet": "تحديث يومي لأسعار الذهب في الإمارات."
+    },
+    {
+      "position": 5,
+      "title": "أسعار الذهب عيار 21 وعيار 24",
+      "link": "https://www.almasryalyoum.com/news/details/3210987",
+      "displayed_link": "www.almasryalyoum.com",
+      "snippet": "تغطية يومية لأسعار الذهب في الأسواق العربية."
+    }
+  ]
+}

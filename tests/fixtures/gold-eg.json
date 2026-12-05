@@ -1,0 +1,111 @@
+{
+  "search_metadata": {
+    "status": "Success",
+    "created_at": "2026-12-03T20:00:00Z"
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "سعر الذهب اليوم",
+    "gl": "eg",
+    "hl": "ar",
+    "device": "desktop"
+  },
+  "search_information": {
+    "total_results": 12400000,
+    "time_taken_displayed": 0.42,
+    "query_displayed": "سعر الذهب اليوم"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "title": "اشتري سبائك الذهب أونلاين",
+      "link": "https://www.btcegyptgold.com/ar",
+      "displayed_link": "btcegyptgold.com",
+      "snippet": "سبائك وعملات ذهبية معتمدة."
+    }
+  ],
+  "local_results": [
+    {
+      "position": 1,
+      "title": "محلات الصاغة - مدينة نصر",
+      "type": "محل مجوهرات",
+      "rating": 4.3,
+      "address": "شارع عباس العقاد، القاهرة"
+    },
+    {
+      "position": 2,
+      "title": "ذهب مصر",
+      "type": "محل مجوهرات",
+      "rating": 4.1,
+      "address": "وسط البلد، القاهرة"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "كم سعر جرام الذهب عيار 21 اليوم؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D9%83%D9%85%20%D8%B3%D8%B9%D8%B1%20%D8%AC%D8%B1%D8%A7%D9%85%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%B9%D9%8A%D8%A7%D8%B1%2021%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D8%9F"
+    },
+    {
+      "question": "هل ينزل سعر الذهب الفترة الجاية؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D9%87%D9%84%20%D9%8A%D9%86%D8%B2%D9%84%20%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%A7%D9%8A%D8%A9%D8%9F"
+    },
+    {
+      "question": "إيه الفرق بين عيار 21 وعيار 24؟",
+      "snippet": "",
+      "link": "https://www.google.com/search?q=%D8%A5%D9%8A%D9%87%20%D8%A7%D9%84%D9%81%D8%B1%D9%82%20%D8%A8%D9%8A%D9%86%20%D8%B9%D9%8A%D8%A7%D8%B1%2021%20%D9%88%D8%B9%D9%8A%D8%A7%D8%B1%2024%D8%9F"
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "سعر الدولار اليوم في مصر",
+      "link": "https://www.google.com/search?q=%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D9%81%D9%8A%20%D9%85%D8%B5%D8%B1"
+    },
+    {
+      "query": "أسعار الفضة اليوم",
+      "link": "https://www.google.com/search?q=%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D9%81%D8%B6%D8%A9%20%D8%A7%D9%84%D9%8A%D9%88%D9%85"
+    },
+    {
+      "query": "سعر الذهب عيار 18",
+      "link": "https://www.google.com/search?q=%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%B9%D9%8A%D8%A7%D8%B1%2018"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "سعر الذهب اليوم مباشر",
+      "link": "https://www.goldpricetoday.com/ar/gold-prices",
+      "displayed_link": "www.goldpricetoday.com",
+      "snippet": "أسعار الذهب اليوم محدثة لحظة بلحظة بالعملات العربية."
+    },
+    {
+      "position": 2,
+      "title": "سعر الذهب في مصر اليوم - اليوم السابع",
+      "link": "https://www.youm7.com/story/2026/12/3/gold/700001",
+      "displayed_link": "www.youm7.com",
+      "snippet": "سعر الجرام عيار 21 في محلات الصاغة المصرية."
+    },
+    {
+      "position": 3,
+      "title": "Gold Price Today - Investing.com",
+      "link": "https://sa.investing.com/currencies/xau-usd",
+      "displayed_link": "sa.investing.com",
+      "snippet": "تابع سعر الأوقية والجرام مباشرة مع الرسوم البيانية."
+    },
+    {
+      "position": 4,
+      "title": "أسعار الصاغة في مصر",
+      "link": "https://www.masrawy.com/news/gold-prices",
+      "displayed_link": "www.masrawy.com",
+      "snippet": "آخر تحديث لأسعار الذهب في السوق المصري."
+    },
+    {
+      "position": 5,
+      "title": "أسعار الذهب عيار 21 وعيار 24",
+      "link": "https://www.almasryalyoum.com/news/details/3210987",
+      "displayed_link": "www.almasryalyoum.com",
+      "snippet": "تغطية يومية لأسعار الذهب في الأسواق العربية."
+    }
+  ]
+}
