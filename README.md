@@ -1,13 +1,20 @@
 # Daleel (دليل)
 
+**English** | [العربية](README.ar.md)
+
+**العربية أولا:** دليل فيديو يشرح تطبيق SerpApi كامل، خطوة بخطوة.
+
+<video controls width="960" poster="media/daleel-tutorial-ar.png" src="media/daleel-tutorial-ar.mp4"></video>
+
+<video controls width="960" poster="media/daleel-tutorial-en.png" src="media/daleel-tutorial-en.mp4"></video>
+
 Daleel (دليل, "guide") is a **complete SerpApi application**: it compares how
 Google answers the same Arabic query in Egypt, Saudi Arabia, the UAE and
 Morocco, side by side, and tracks a domain's rank in each market over time.
 
 It is not a tutorial demo. The repository contains the production dashboard,
 the rank tracker, the bilingual UI, a MongoDB store, fixture-backed tests,
-a manual live-check script, the `serpkit` contract suite, and a Remotion
-tutorial that walks through the workflow.
+a manual live-check script and the `serpkit` contract suite.
 
 ## What is included
 
@@ -30,9 +37,6 @@ tutorial that walks through the workflow.
   contract: a fixture server, a 19-case JSON spec, five independent runners
   (Go, Rust, TypeScript, Ruby, C#), and a mutation gate that requires each
   deliberately broken client to fail.
-- **Remotion tutorial** — `tutorial/remotion/` is a small React video project
-  that explains install, key setup, compare, results, rank tracking,
-  Arabic/English and numerals, fixture tests, and deploy.
 
 ## Run it
 
@@ -88,16 +92,13 @@ the fixture server and every runner, runs all runners against the 19-case
 contract, then runs the mutation and claims gates. It uses only
 `127.0.0.1` and needs no SerpApi key.
 
-The Remotion tutorial is documented in
-[`tutorial/remotion/README.md`](tutorial/remotion/README.md).
-
 ## Repository layout
 
 | Path | What it is |
 |---|---|
 | `app/`, `lib/`, `scripts/`, `tests/` | the Daleel Next.js application, tests and live-check script |
 | `serpkit/` | the SerpApi-style contract suite and five runners |
-| `tutorial/remotion/` | the Remotion tutorial video project |
+| `media/` | the rendered Arabic and English tutorial videos |
 | `docs/` | demo script and Arabic write-up |
 
 ## Limits
@@ -105,7 +106,7 @@ The Remotion tutorial is documented in
 Four markets in v1, Google Search only, rank checks run on demand, free-plan
 budget. Maps and News are the v2 direction. The fixture-backed tests need no
 network or credentials; live calls require `SERPAPI_KEY`. Deployment is on
-Vercel at `https://daleel.sifr.is-a.dev`, with MongoDB as the shared store so
+Vercel at `https://daleel-psi.vercel.app`, with MongoDB as the shared store so
 results survive across serverless invocations. See `.env.example` for the
 runtime configuration.
 
