@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/brand/product.svg" alt="daleel" width="64" height="64"></p>
+
 <div dir="rtl" align="right">
 
 # دليل (Daleel)
@@ -118,3 +120,5 @@ SerpApi الحية تحتاج `SERPAPI_KEY`، بينما اختبارات الر
 - [النسخة الإنجليزية](README.md)
 
 </div>
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/brand/lockup-horizontal-light.svg"><img src="assets/brand/lockup-horizontal-dark.svg" alt="Sifr" width="240"></picture><br><sub>Part of <a href="https://sifr.is-a.dev">Sifr / صفر</a> · <a href="assets/brand/README.md">Brand assets</a></sub></p>
