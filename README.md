@@ -104,16 +104,3 @@ contract, then runs the mutation and claims gates. It uses only
 | `serpkit/` | the SerpApi-style contract suite and five runners |
 | `media/` | the rendered Arabic and English tutorial videos |
 | `docs/` | demo script and Arabic write-up |
-
-## Limits
-
-Four markets in v1, Google Search only, rank checks run on demand, free-plan
-budget. Maps and News are the v2 direction. The fixture-backed tests need no
-network or credentials; live calls require `SERPAPI_KEY`. Deployment is on
-Vercel at `https://daleel-psi.vercel.app`, with MongoDB as the shared store so
-results survive across serverless invocations. See `.env.example` for the
-runtime configuration.
-
-Arabic: [README.ar.md](README.ar.md).
-
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/brand/lockup-horizontal-light.svg"><img src="assets/brand/lockup-horizontal-dark.svg" alt="Sifr" width="240"></picture><br><sub>Part of <a href="https://sifr.is-a.dev">Sifr / صفر</a> · <a href="assets/brand/README.md">Brand assets</a></sub></p>
