@@ -55,7 +55,7 @@ export default async function ComparePage({ params }: { params: Promise<{ id: st
                     <span className={`rank-badge${pos === null ? " miss" : ""}`} key={m.code}>
                       <span className="dot" style={{ background: MARKET_COLORS[m.code] }} />
                       {marketName(m.code, locale)}
-                      <span className="num">{pos === null ? "—" : fmt(pos)}</span>
+                      <span className="num">{pos === null ? "-" : fmt(pos)}</span>
                     </span>
                   );
                 })}
@@ -89,7 +89,7 @@ export default async function ComparePage({ params }: { params: Promise<{ id: st
               </span>
             ))
           ) : (
-            <span className="muted small">—</span>
+            <span className="muted small">-</span>
           )}
         </div>
         <div className="market-grid" style={{ marginTop: 18 }}>
@@ -107,7 +107,7 @@ export default async function ComparePage({ params }: { params: Promise<{ id: st
                     </span>
                   ))
                 ) : (
-                  <span className="muted small">—</span>
+                  <span className="muted small">-</span>
                 )}
               </div>
             </div>
@@ -137,7 +137,7 @@ export default async function ComparePage({ params }: { params: Promise<{ id: st
                     </li>
                   ))
                 ) : (
-                  <li className="muted">—</li>
+                  <li className="muted">-</li>
                 )}
               </ul>
             </div>
@@ -167,7 +167,7 @@ export default async function ComparePage({ params }: { params: Promise<{ id: st
                   ))}
                 </ul>
               ) : (
-                <p className="muted small">—</p>
+                <p className="muted small">-</p>
               )}
               <h3 className="small muted">{t(locale, "ads")}</h3>
               {insights.ads[m.code].length ? (
@@ -203,7 +203,7 @@ export default async function ComparePage({ params }: { params: Promise<{ id: st
                     </span>
                   ))
                 ) : (
-                  <span className="muted small">—</span>
+                  <span className="muted small">-</span>
                 )}
               </div>
             </div>

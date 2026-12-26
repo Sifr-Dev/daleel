@@ -22,22 +22,22 @@ a manual live-check script and the `serpkit` contract suite.
 
 ## What is included
 
-- **Four-market comparison dashboard** — one Arabic query, four Google
+- **Four-market comparison dashboard** - one Arabic query, four Google
   markets, with organic ranks, ads, local pack, People Also Ask and related
   searches aligned in a single view. Shared results and results unique to a
   market are marked.
-- **Rank tracker** — a domain's position per country, checked on demand, with
+- **Rank tracker** - a domain's position per country, checked on demand, with
   history charts.
-- **Bilingual UI** — Arabic first and fully RTL, with an English toggle and an
+- **Bilingual UI** - Arabic first and fully RTL, with an English toggle and an
   Arabic (Eastern) numerals option.
-- **MongoDB store** — every (query, market) response is cached for 24 hours,
+- **MongoDB store** - every (query, market) response is cached for 24 hours,
   and rank history lives in the same shared database. `MONGODB_URI` is the
   only store configuration needed; `MONGODB_DB` defaults to `daleel`.
-- **Fixture-backed tests** — `npm test` runs Vitest against saved SerpApi
+- **Fixture-backed tests** - `npm test` runs Vitest against saved SerpApi
   responses; no network and no API key are used.
-- **Live-check script** — `npm run live-check` makes real SerpApi calls for one
+- **Live-check script** - `npm run live-check` makes real SerpApi calls for one
   query and writes a dated validation note.
-- **serpkit contract suite** — `serpkit/` is a language-neutral SerpApi-style
+- **serpkit contract suite** - `serpkit/` is a language-neutral SerpApi-style
   contract: a fixture server, a 19-case JSON spec, five independent runners
   (Go, Rust, TypeScript, Ruby, C#), and a mutation gate that requires each
   deliberately broken client to fail.

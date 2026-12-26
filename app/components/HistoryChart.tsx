@@ -18,7 +18,7 @@ const PAD = 6;
 export default function HistoryChart({ points, color, arabicDigits }: Props) {
   const known = points.filter((p) => p.position !== null) as { checkedAt: string; position: number }[];
   if (known.length === 0) {
-    return <span className="muted small">—</span>;
+    return <span className="muted small">-</span>;
   }
   const maxPos = Math.max(10, ...known.map((p) => p.position));
   const n = points.length;
