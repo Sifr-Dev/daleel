@@ -32,7 +32,7 @@
     "vite": "^8.2.2",
     "vitest": "^5.0.0-beta.1"
   },
-  "author": "Mohamed Salahy",
+  "author": "Mohamed Abdullah Salahi",
   "license": "MIT",
   "description": "Daleel (\u062f\u0644\u064a\u0644): compare Google results for one Arabic query across Egypt, Saudi Arabia, the UAE and Morocco"
 }
